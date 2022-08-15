@@ -16,7 +16,6 @@ public class helloworld {
 		System.out.println("Wow");
 				
 	}
-
-마크다운을 이용한 문서작성 습관을 들이자
 }
 ```
+마크다운을 이용한 문서작성 습관을 들이자
